@@ -17,7 +17,7 @@ Testado em Mac com Apple Silicon. O código também procura o Chrome e o FFmpeg 
 ## Instalar
 
 ```bash
-npm install -g three-to-mp4
+npm install -g github:braunfloripa-oss/three-to-mp4
 ```
 
 ## Usar
