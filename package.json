@@ -1,14 +1,22 @@
 {
   "name": "three-to-mp4",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "description": "Render three.js scenes to MP4 in social media formats, frame by frame",
-  "private": true,
+  "keywords": ["three", "threejs", "webgl", "video", "mp4", "render", "ffmpeg", "animation", "motion-graphics", "reels", "cli"],
+  "homepage": "https://github.com/braunfloripa-oss/three-to-mp4#readme",
+  "bugs": "https://github.com/braunfloripa-oss/three-to-mp4/issues",
+  "repository": { "type": "git", "url": "git+https://github.com/braunfloripa-oss/three-to-mp4.git" },
   "license": "MIT",
+  "author": "braunfloripa-oss",
   "type": "module",
+  "bin": { "three-to-mp4": "bin/cli.mjs" },
+  "exports": { ".": "./src/export.mjs" },
+  "files": ["bin", "src", "scenes/example.js"],
+  "engines": { "node": ">=20.6" },
   "scripts": {
-    "ver": "node ferramentas/ver.mjs",
-    "exportar": "node ferramentas/exportar.mjs",
-    "verificar": "node ferramentas/verificar.mjs"
+    "preview": "node bin/cli.mjs preview",
+    "export": "node bin/cli.mjs export",
+    "test": "node --test"
   },
   "dependencies": {
     "puppeteer-core": "^24.43.1",
