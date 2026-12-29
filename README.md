@@ -17,7 +17,7 @@ Tested on macOS with Apple Silicon. The code looks for Chrome and FFmpeg on Linu
 ## Install
 
 ```bash
-npm install -g github:braunfloripa-oss/three-to-mp4
+npm install -g three-to-mp4
 ```
 
 ## Use
