@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Prévia</title>
+<style>
+  html,body{margin:0;height:100%;background:#17181b;color:#eee;font:14px system-ui,sans-serif}
+  body{display:flex;flex-direction:column}
+  #palco{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:16px}
+  canvas{max-width:100%;max-height:100%;display:block}
+  #barra{display:flex;gap:12px;align-items:center;padding:12px 16px;background:#222429}
+  #barra input[type=range]{flex:1}
+  #tempo{font-variant-numeric:tabular-nums;min-width:96px;text-align:right}
+  button,select{font:inherit;padding:6px 12px}
+  #erro{color:#ffb4a8;white-space:pre-wrap;padding:0 16px}
+</style>
+<script type="importmap">
+{"imports":{"three":"/node_modules/three/build/three.module.js","three/webgpu":"/node_modules/three/build/three.webgpu.js","three/tsl":"/node_modules/three/build/three.tsl.js","three/addons/":"/node_modules/three/examples/jsm/"}}
+</script>
+</head>
+<body>
+<div id="palco"></div>
+<div id="erro" role="alert"></div>
+<div id="barra">
+  <select id="cena" aria-label="Cena"></select>
+  <select id="formato" aria-label="Formato"></select>
+  <button id="play">Pausar</button>
+  <input id="linha" type="range" min="0" max="1" step="0.0001" value="0" aria-label="Tempo">
+  <span id="tempo"></span>
+</div>
+<script type="module" src="/ferramentas/palco.js"></script>
+</body>
+</html>

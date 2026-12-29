@@ -1,0 +1,17 @@
+{
+  "name": "three-to-mp4",
+  "version": "1.0.0",
+  "description": "Render three.js scenes to MP4 in social media formats, frame by frame",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "ver": "node ferramentas/ver.mjs",
+    "exportar": "node ferramentas/exportar.mjs",
+    "verificar": "node ferramentas/verificar.mjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "^24.43.1",
+    "three": "^0.188.0"
+  }
+}
