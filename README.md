@@ -10,7 +10,7 @@ Screen recording drops frames when a scene is heavy. This tool draws each frame 
 
 ## Requirements
 
-Node.js 20.6 or newer, [FFmpeg](https://ffmpeg.org) and Google Chrome.
+Node.js 22.12 or newer, [FFmpeg](https://ffmpeg.org) and Google Chrome.
 
 Tested on macOS with Apple Silicon. The code looks for Chrome and FFmpeg on Linux and Windows too, but nobody has tested it there yet. Reports are welcome.
 

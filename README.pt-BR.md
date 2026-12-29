@@ -10,7 +10,7 @@ Gravar a tela perde quadros quando a cena é pesada. Esta ferramenta desenha cad
 
 ## O que precisa
 
-Node.js 20.6 ou mais novo, [FFmpeg](https://ffmpeg.org) e Google Chrome.
+Node.js 22.12 ou mais novo, [FFmpeg](https://ffmpeg.org) e Google Chrome.
 
 Testado em Mac com Apple Silicon. O código também procura o Chrome e o FFmpeg no Linux e no Windows, mas ninguém testou ali ainda. Se você testar, conte como foi.
 
